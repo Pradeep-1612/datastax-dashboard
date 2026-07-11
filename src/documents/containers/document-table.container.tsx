@@ -127,7 +127,7 @@ const DocumentTableContainer: React.FC = () => {
         </p>
       </div>
       <TableContainer
-        style={{ height: "calc(100vh - 250px)", overflow: "auto" }}
+        style={{ height: "calc(100vh - 290px)", overflow: "auto" }}
       >
         <Table>
           <TableHead>
