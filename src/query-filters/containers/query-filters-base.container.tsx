@@ -3,7 +3,7 @@ function QueryFiltersBaseContainer() {
     <div className="query-filters-base">
       <h1>Query filters</h1>
       <br />
-      <p>We'll consider this feature based on user demand and usage.</p>
+      <p>We'll evaluate this feature as priorities align.</p>
     </div>
   );
 }
